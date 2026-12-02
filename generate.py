@@ -22,8 +22,8 @@ INFO = [  # (key, value) — order = order on the card
     ("Host", "University of Lagos, NG"),
     ("Kernel", "CS Student -> Backend Engineer"),
     ("Environment", "Antigravity, OpenCode, Windows"),
-    ("Tools", "Git, GitHub, Vercel"),
-    ("Languages.Programming", "Python, JavaScript, HTML/CSS"),
+    ("Tools", "Git, PostgreSQL, Supabase, Vercel, Railway"),
+    ("Languages.Programming", "Python, TypeScript, JavaScript, SQL"),
     ("Languages.Real", "English"),
     ("Focus", "Backend (Python + Django)"),
     ("Interests", "Fintech, APIs, DSA"),
@@ -40,6 +40,10 @@ QUOTE = ["// Building technology", "// for African problems."]
 # ───────────────────────────────────────────────────────────
 
 WIDTH = 60  # characters per info line (dot leaders fill the gap)
+
+# Commits bigger than this are skipped in "Lines of Code" (e.g. a committed
+# node_modules folder or lockfile), so the number reflects code you wrote.
+MAX_COMMIT_LINES = 5000
 
 THEMES = {
     "dark": dict(bg="#161b22", text="#c9d1d9", key="#ffa657", value="#a5d6ff",
@@ -103,6 +107,8 @@ def fetch_stats(token):
             h = hist["repository"]["defaultBranchRef"]["target"]["history"]
             for c in h["nodes"]:
                 commits += 1
+                if c["additions"] + c["deletions"] > MAX_COMMIT_LINES:
+                    continue
                 adds += c["additions"]
                 dels += c["deletions"]
             if not h["pageInfo"]["hasNextPage"]:
