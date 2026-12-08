@@ -98,13 +98,20 @@ def fetch_stats(token):
         owner, name = r["nameWithOwner"].split("/")
         cursor = None
         while True:
-            hist = gql(
-                """query($o:String!,$n:String!,$id:ID!,$cursor:String){ repository(owner:$o,name:$n){
-                     defaultBranchRef{ target{ ... on Commit{
-                       history(first:100, after:$cursor, author:{id:$id}){
-                         pageInfo{hasNextPage endCursor} nodes{additions deletions} } } } } } }""",
-                {"o": owner, "n": name, "id": uid, "cursor": cursor}, token)
-            h = hist["repository"]["defaultBranchRef"]["target"]["history"]
+            try:
+                hist = gql(
+                    """query($o:String!,$n:String!,$id:ID!,$cursor:String){ repository(owner:$o,name:$n){
+                         defaultBranchRef{ target{ ... on Commit{
+                           history(first:100, after:$cursor, author:{id:$id}){
+                             pageInfo{hasNextPage endCursor} nodes{additions deletions} } } } } } }""",
+                    {"o": owner, "n": name, "id": uid, "cursor": cursor}, token)
+                h = ((((hist.get("repository") or {}).get("defaultBranchRef") or {})
+                      .get("target") or {}).get("history"))
+            except Exception as e:  # one bad repo shouldn't blank the whole card
+                print(f"  skipped {owner}/{name}: {e}")
+                break
+            if not h:
+                break
             for c in h["nodes"]:
                 commits += 1
                 if c["additions"] + c["deletions"] > MAX_COMMIT_LINES:
@@ -241,16 +248,28 @@ text, tspan {{white-space: pre;}}
 
 
 if __name__ == "__main__":
-    token = os.environ.get("GH_TOKEN")
-    stats = None
-    if token:
+    # Try the personal token first, then GitHub's built-in Actions token as a backup.
+    tokens = [(name, os.environ.get(name)) for name in ("GH_TOKEN", "GITHUB_TOKEN")]
+    tokens = [(n, t) for n, t in tokens if t]
+    stats, failed = None, False
+    for name, token in tokens:
         try:
             stats = fetch_stats(token)
-            print("stats:", stats)
-        except Exception as e:  # keep the card building even if the API hiccups
-            print("could not fetch stats:", e)
+            print(f"stats (via {name}):", stats)
+            break
+        except Exception as e:
+            print(f"could not fetch stats with {name}: {e}")
+            if "401" in str(e):
+                print(f"  -> {name} is invalid or expired. Regenerate it and update the secret.")
+            failed = True
+    if tokens and stats is None:
+        # Keep the last good card instead of overwriting it with "--", and fail the run
+        # so the problem shows up as a red X in the Actions tab instead of hiding.
+        raise SystemExit("No working token: card left unchanged.")
     here = os.path.dirname(os.path.abspath(__file__))
     for theme in THEMES:
         with open(os.path.join(here, f"{theme}_mode.svg"), "w", encoding="utf-8") as f:
             f.write(build(theme, stats))
     print("wrote dark_mode.svg and light_mode.svg")
+    if failed:
+        print("::warning::The personal token failed; stats came from the backup token.")
