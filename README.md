@@ -71,8 +71,8 @@ I build products for problems I see around me in Lagos: invoices that never get 
 ## What I work with
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,django,fastapi,postgres,supabase,ts,js,react,nextjs,tailwind,git,githubactions,vercel&theme=dark">
-  <img src="https://skillicons.dev/icons?i=py,django,fastapi,postgres,supabase,ts,js,react,nextjs,tailwind,git,githubactions,vercel&theme=light" alt="Python, Django, FastAPI, PostgreSQL, Supabase, TypeScript, JavaScript, React, Next.js, Tailwind, Git, GitHub Actions, Vercel">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="620" alt="Python, Django, FastAPI, PostgreSQL, Supabase, SQLite, Node.js, Express, TypeScript, JavaScript, React, Next.js, Tailwind CSS, Three.js, HTML, CSS, Git, GitHub, GitHub Actions, Vercel">
 </picture>
 
 ## whoami
