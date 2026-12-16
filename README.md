@@ -1,89 +1,88 @@
-<a href="https://github.com/oyedelemartins480-lab">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
-    <img alt="Martins Oyedele — neofetch-style GitHub profile card" src="light_mode.svg">
-  </picture>
-</a>
+<a href="https://wmars.live"><img src="assets/hero.svg" width="100%" alt="MARS. Martins Oyedele. Backend engineer. Building for Africa from Lagos."></a>
 
-<div align="center">
+<p align="center">
+  <a href="https://wmars.live"><img src="assets/link-portfolio.svg" height="40" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/martinsoyedele/"><img src="assets/link-linkedin.svg" height="40" alt="LinkedIn"></a>
+  <a href="https://x.com/martinsoyedele_"><img src="assets/link-x.svg" height="40" alt="X"></a>
+  <a href="https://www.youtube.com/@marsdotexe"><img src="assets/link-youtube.svg" height="40" alt="YouTube"></a>
+  <a href="https://www.instagram.com/martinsoyedele"><img src="assets/link-instagram.svg" height="40" alt="Instagram"></a>
+  <a href="mailto:oyedelemartins65@gmail.com"><img src="assets/link-email.svg" height="40" alt="Email"></a>
+</p>
 
-<a href="https://github.com/oyedelemartins480-lab">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=FFA657&center=true&vCenter=true&width=620&lines=Backend+engineer+in+the+making+%F0%9F%9B%A0%EF%B8%8F;Python+%2B+Django+%C2%B7+TypeScript+%2B+Next.js;Building+technology+for+African+problems+%F0%9F%8C%8D;Hackathons+%C2%B7+fintech+%C2%B7+APIs" alt="Typing intro" />
-</a>
+I build products for problems I see around me in Lagos: invoices that never get paid, scam links on WhatsApp, deadlines students miss. I'm studying Computer Science at the **University of Lagos**, and I care most about the part you don't see: APIs, payments and data that stays correct.
 
-<a href="https://www.linkedin.com/in/martins-oyedele-047762268"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://x.com/martinsoyedele"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-<a href="https://instagram.com/martinsoyedele"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="mailto:oyedelemartins65@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=ffa657" alt="Email" /></a>
+**I'm open to software engineering internships.** [See my CV](https://wmars.live/cv) or [send me an email](mailto:oyedelemartins65@gmail.com).
 
-</div>
-
-### 👋 About me
-
-- 🎓 Computer Science student at the **University of Lagos**
-- 🛠️ Focused on **backend engineering**: APIs, payments infrastructure, databases, and the systems behind products
-- 🏆 I build at hackathons and ship MVPs, from fintech middleware on Nomba's API to real-time team apps
-- 🌍 Long-term goal: build ventures that solve **African problems** with technology
-- 🔭 Open to **software engineering internships**
-
-### 🚀 Featured projects
+## What I've built
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/oyedelemartins480-lab/byte">⚡ Byte</a></h4>
-      Real-time focus rooms for teams: shared goals, hourly check-ins, AI recaps, a focus score and voice huddles.<br/><br/>
-      <code>Next.js</code> <code>TypeScript</code> <code>Supabase</code> <code>PostgreSQL</code> <code>LiveKit</code>
+      <a href="https://github.com/oyedelemartins480-lab/byte"><img src="assets/byte.webp" alt="Byte home page: WhatsApp is where you talk, Byte is where you lock in"></a>
+      <h3>Byte</h3>
+      <p>Team chat that helps you finish things. Everyone drops a goal, checks in on a timer and gets an AI recap at the end.</p>
+      <p><b><a href="https://byte-lac.vercel.app">Try it</a></b> · <a href="https://github.com/oyedelemartins480-lab/byte">Code</a><br><sub>Next.js, Supabase Realtime, LiveKit</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/oyedelemartins480-lab/anchorpay">🏦 AnchorPay</a></h4>
-      Permanent virtual accounts on top of Nomba's expiring ones, with webhook reconciliation and a REST API. Built for the Nomba x DevCareer Hackathon.<br/><br/>
-      <code>Python</code> <code>Django</code> <code>DRF</code> <code>PostgreSQL</code> <code>Railway</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/oyedelemartins480-lab/Ideabox-ai">💡 IdeaBox</a></h4>
-      Turns a raw idea into a 3-milestone launch plan through a one-question-at-a-time AI chat.<br/><br/>
-      <code>React</code> <code>TypeScript</code> <code>Express</code> <code>LLM APIs</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/oyedelemartins480-lab/moodsky">🌤️ MoodSky</a> · <a href="https://moodsky-bay.vercel.app/">live</a></h4>
-      A weather app where a cloud character's face shows the forecast. Live data from Open-Meteo.<br/><br/>
-      <code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code> <code>Open-Meteo</code>
+      <a href="https://github.com/oyedelemartins480-lab/checkam"><img src="assets/checkam.webp" alt="Checkam home page: Before you click, check am"></a>
+      <h3>Checkam</h3>
+      <p>Paste a link or a WhatsApp message and find out if it's a scam, and why, in English or Pidgin.</p>
+      <p><b><a href="https://checkam.wmars.live">Try it</a></b> · <a href="https://github.com/oyedelemartins480-lab/checkam">Code</a><br><sub>FastAPI, Next.js, PostgreSQL</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/oyedelemartins480-lab/marketplace-app">🛡️ Truvend</a> · 🚧</h4>
-      P2P marketplace with escrow and fraud-risk signals, built around classic design patterns (strategy, state, command, observer…).<br/><br/>
-      <code>Next.js</code> <code>TypeScript</code> <code>Supabase</code>
+      <a href="https://github.com/oyedelemartins480-lab/billam"><img src="assets/billam.webp" alt="Billam home page: Send a proper invoice in 60 seconds"></a>
+      <h3>Billam</h3>
+      <p>Invoices for Nigerian businesses. Send one link, and get paid by card or transfer on the same page.</p>
+      <p><a href="https://github.com/oyedelemartins480-lab/billam">Code</a><br><sub>Next.js, PostgreSQL, Paystack</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/oyedelemartins480-lab/aura-one-landing-page">🔊 Aura One</a></h4>
-      A product launch page with a real-time 3D model you can rotate, explode and recolour.<br/><br/>
-      <code>React</code> <code>Three.js</code> <code>TypeScript</code>
+      <a href="https://github.com/oyedelemartins480-lab/anchorpay"><img src="assets/anchorpay.webp" alt="AnchorPay dashboard listing customers, balances and account numbers"></a>
+      <h3>AnchorPay</h3>
+      <p>Gives every customer one account number that never changes, on top of Nomba's API. A finalist at the Nomba hackathon.</p>
+      <p><a href="https://github.com/oyedelemartins480-lab/anchorpay">Code</a><br><sub>Django REST Framework, PostgreSQL</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/oyedelemartins480-lab/runway"><img src="assets/runway.webp" alt="Runway showing opportunities as a departures board"></a>
+      <h3>Runway</h3>
+      <p>A departures board for scholarships, hackathons and grants, counting down to every deadline.</p>
+      <p><b><a href="https://runway-tau-bay.vercel.app">Try it</a></b> · <a href="https://github.com/oyedelemartins480-lab/runway">Code</a><br><sub>JavaScript, Supabase</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/oyedelemartins480-lab/problemradar"><img src="assets/problemradar.webp" alt="ProblemRadar showing a ranked list of problems"></a>
+      <h3>ProblemRadar</h3>
+      <p>Reads about 50 sources every morning and ranks real problems worth building for.</p>
+      <p><b><a href="https://oyedelemartins480-lab.github.io/problemradar">Try it</a></b> · <a href="https://github.com/oyedelemartins480-lab/problemradar">Code</a><br><sub>Python, GitHub Actions, Next.js</sub></p>
     </td>
   </tr>
 </table>
 
-### 🧰 Tech stack
+## Smaller things, worth a look
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,django,ts,js,react,nextjs,nodejs,express,postgres,supabase,tailwind,threejs,git,github,vercel&perline=8&theme=dark" alt="Tech stack: Python, Django, TypeScript, JavaScript, React, Next.js, Node.js, Express, PostgreSQL, Supabase, Tailwind, Three.js, Git, GitHub, Vercel" />
-  </a>
-</p>
+**Moving money safely:** [double-entry-ledger](https://github.com/oyedelemartins480-lab/double-entry-ledger), [paystack-webhook-demo](https://github.com/oyedelemartins480-lab/paystack-webhook-demo), [idempotency-demo](https://github.com/oyedelemartins480-lab/idempotency-demo), [rate-limiter-py](https://github.com/oyedelemartins480-lab/rate-limiter-py)
 
-### 🐍 Contributions
+**Made for Nigeria:** [naija-inflation-charts](https://github.com/oyedelemartins480-lab/naija-inflation-charts), [ng-phone](https://github.com/oyedelemartins480-lab/ng-phone), [naira-format](https://github.com/oyedelemartins480-lab/naira-format), [ng-states](https://github.com/oyedelemartins480-lab/ng-states)
+
+**From scratch:** [neural-net-from-scratch](https://github.com/oyedelemartins480-lab/neural-net-from-scratch), [physics-playground](https://github.com/oyedelemartins480-lab/physics-playground), [tiny-shell](https://github.com/oyedelemartins480-lab/tiny-shell), [spam-classifier](https://github.com/oyedelemartins480-lab/spam-classifier)
+
+## What I work with
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oyedelemartins480-lab/oyedelemartins480-lab/output/github-snake-dark.svg" />
-  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/oyedelemartins480-lab/oyedelemartins480-lab/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,django,fastapi,postgres,supabase,ts,js,react,nextjs,tailwind,git,githubactions,vercel&theme=dark">
+  <img src="https://skillicons.dev/icons?i=py,django,fastapi,postgres,supabase,ts,js,react,nextjs,tailwind,git,githubactions,vercel&theme=light" alt="Python, Django, FastAPI, PostgreSQL, Supabase, TypeScript, JavaScript, React, Next.js, Tailwind, Git, GitHub Actions, Vercel">
 </picture>
 
-<div align="center">
+## whoami
 
-<sub>// Building technology for African problems.</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
+  <img src="light_mode.svg" width="100%" alt="A terminal-style card with a portrait of Martins in text characters, his tools and contacts, and live GitHub stats">
+</picture>
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oyedelemartins480-lab/oyedelemartins480-lab/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/oyedelemartins480-lab/oyedelemartins480-lab/output/github-snake.svg" width="100%" alt="A snake eating my contribution graph">
+</picture>

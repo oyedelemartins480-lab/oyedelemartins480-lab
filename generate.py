@@ -23,7 +23,7 @@ INFO = [  # (key, value) — order = order on the card
     ("Kernel", "CS Student -> Backend Engineer"),
     ("Environment", "Antigravity, OpenCode, Windows"),
     ("Tools", "Git, PostgreSQL, Supabase, Vercel, Railway"),
-    ("Languages.Programming", "Python, TypeScript, JavaScript, SQL"),
+    ("Languages.Programming", "Python, TypeScript, JS, SQL"),
     ("Languages.Real", "English"),
     ("Focus", "Backend (Python + Django)"),
     ("Interests", "Fintech, APIs, DSA"),
@@ -32,8 +32,11 @@ INFO = [  # (key, value) — order = order on the card
 CONTACT = [
     ("Timezone", "WAT (UTC+1)"),
     ("Email", ""),  # add your email — empty lines are skipped
-    ("LinkedIn", "in/martins-oyedele-047762268"),
+    ("Website", "wmars.live"),
+    ("LinkedIn", "in/martinsoyedele"),
+    ("X", "@martinsoyedele_"),
     ("Instagram", "@martinsoyedele"),
+    ("YouTube", "@marsdotexe"),
 ]
 STATUS = "Building in public"
 QUOTE = ["// Building technology", "// for African problems."]
@@ -208,7 +211,7 @@ def build(theme, stats):
     lines.append("")
     lines.append(t("cc", "—" * WIDTH))
     for q in QUOTE:
-        lines.append(t("cc", q.rjust(WIDTH)))
+        lines.append(t("value", q.rjust(WIDTH)))
 
     lh, top, fs = 20, 34, 15
     art_x, info_x = 22, 412
